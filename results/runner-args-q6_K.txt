@@ -1,0 +1,1 @@
+/usr/local/lib/ollama/llama-server --model <store>/blobs/sha256-baa00d4a5c69996c809f94d8035f79d62cbc6c41b6f3559e7693c11acee1a022 --port 43219 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4

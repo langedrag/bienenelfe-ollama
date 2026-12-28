@@ -1,0 +1,1520 @@
+{
+ "model": "bienenelfe-mini:12b-q6_K",
+ "failed": [],
+ "cases": {
+  "thinking, not asked for": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:52.413087627Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Need parse numbers: 9.11 vs 9.9. Compare decimal. 9.9 = 9.90, which is larger than 9.11. Answer. Need maybe \"9.9 is larger.\"\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 522304840,
+     "load_duration": 1073791,
+     "prompt_eval_count": 68,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 209766000,
+     "eval_count": 66,
+     "eval_duration": 309647000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:52.720836325Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare 9.11 vs 9.9. Convert: 9.11 = 9.11, 9.9 = 9.9 = 9.90. Larger is 9.9. Need briefly.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 306770245,
+     "load_duration": 594453,
+     "prompt_eval_count": 68,
+     "prompt_eval_cached_count": 63,
+     "prompt_eval_duration": 16104000,
+     "eval_count": 68,
+     "eval_duration": 288081000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:52.951131427Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare 9.11 vs 9.9. 9.9 = 9.90, larger than 9.11. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 229312020,
+     "load_duration": 559659,
+     "prompt_eval_count": 68,
+     "prompt_eval_cached_count": 63,
+     "prompt_eval_duration": 15495000,
+     "eval_count": 50,
+     "eval_duration": 211821000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:53.300446001Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Need interpret numbers: 9.11 vs 9.9. On decimal, 9.11 < 9.9 because 9.11 = 9.11, 9.9 = 9.90. So 9.9 larger. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 348643768,
+     "load_duration": 1399752,
+     "prompt_eval_count": 68,
+     "prompt_eval_cached_count": 63,
+     "prompt_eval_duration": 14700000,
+     "eval_count": 78,
+     "eval_duration": 331409000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:53.5663495Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare decimal: 9.11 vs 9.9. 9.9 = 9.90 > 9.11. Larger is 9.9. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 265240868,
+     "load_duration": 559709,
+     "prompt_eval_count": 68,
+     "prompt_eval_cached_count": 63,
+     "prompt_eval_duration": 16786000,
+     "eval_count": 57,
+     "eval_duration": 241723000
+    }
+   }
+  ],
+  "thinking low": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:53.828759876Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare decimals: 9.11 vs 9.9 = 9.90 vs 9.11, larger 9.9. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 261679357,
+     "load_duration": 812001,
+     "prompt_eval_count": 63,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 38595000,
+     "eval_count": 51,
+     "eval_duration": 216082000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:54.075146338Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare 9.11 vs 9.9. Align decimals: 9.11 vs 9.90, so 9.9 larger. Need briefly.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 245675921,
+     "load_duration": 1429718,
+     "prompt_eval_count": 63,
+     "prompt_eval_cached_count": 58,
+     "prompt_eval_duration": 16509000,
+     "eval_count": 53,
+     "eval_duration": 225863000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:54.305893136Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. Compare 9.11 vs 9.9. 9.9 = 9.90, larger than 9.11. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 230079147,
+     "load_duration": 775914,
+     "prompt_eval_count": 63,
+     "prompt_eval_cached_count": 58,
+     "prompt_eval_duration": 14952000,
+     "eval_count": 50,
+     "eval_duration": 212440000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:54.450486651Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. 9.9 > 9.11. Need answer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 143950641,
+     "load_duration": 716362,
+     "prompt_eval_count": 63,
+     "prompt_eval_cached_count": 58,
+     "prompt_eval_duration": 14536000,
+     "eval_count": 30,
+     "eval_duration": 126819000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:54.676200431Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer briefly. 9.9 > 9.11? Compare 9.90 vs 9.11 yes 9.9 larger. Need answer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 225049165,
+     "load_duration": 1022816,
+     "prompt_eval_count": 63,
+     "prompt_eval_cached_count": 58,
+     "prompt_eval_duration": 14475000,
+     "eval_count": 49,
+     "eval_duration": 207773000
+    }
+   }
+  ],
+  "thinking medium": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:55.075925619Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer brief. Need interpret: 9.11 vs 9.9. Numerically 9.11 < 9.9. But maybe as numbers? 9.11 = 9.11, 9.9 = 9.90, so 9.9 larger. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 399020017,
+     "load_duration": 717995,
+     "prompt_eval_count": 66,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 38307000,
+     "eval_count": 81,
+     "eval_duration": 354091000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:55.278913201Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer brief. Compare 9.11 vs 9.9. Obviously 9.9 larger. Need maybe \"9.9\".\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 202325672,
+     "load_duration": 721121,
+     "prompt_eval_count": 66,
+     "prompt_eval_cached_count": 61,
+     "prompt_eval_duration": 17625000,
+     "eval_count": 42,
+     "eval_duration": 177439000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:55.508738723Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer brief. Compare 9.11 vs 9.9. 9.9 = 9.90, larger than 9.11. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 229148764,
+     "load_duration": 763210,
+     "prompt_eval_count": 66,
+     "prompt_eval_cached_count": 61,
+     "prompt_eval_duration": 14843000,
+     "eval_count": 50,
+     "eval_duration": 211626000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:55.942938044Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer brief. Need compare 9.11 vs 9.9. 9.9 = 9.90. Compare tenths: 9.11 has tenths 1? Wait 9.11 = 9.11. 9.9 = 9.90. 9.9 > 9.11. Answer 9.9. Brief.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 433586733,
+     "load_duration": 801040,
+     "prompt_eval_count": 66,
+     "prompt_eval_cached_count": 61,
+     "prompt_eval_duration": 14616000,
+     "eval_count": 98,
+     "eval_duration": 416248000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.128239278Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger.",
+      "thinking": "We need answer brief. Compare decimal 9.11 vs 9.9 = 9.9 larger. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 184632632,
+     "load_duration": 707576,
+     "prompt_eval_count": 66,
+     "prompt_eval_cached_count": 61,
+     "prompt_eval_duration": 16643000,
+     "eval_count": 38,
+     "eval_duration": 160419000
+    }
+   }
+  ],
+  "thinking off": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.200657654Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger."
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 71712634,
+     "load_duration": 790360,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 36852000,
+     "eval_count": 7,
+     "eval_duration": 28279000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.248426849Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger."
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 47132934,
+     "load_duration": 800981,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 16353000,
+     "eval_count": 7,
+     "eval_duration": 28215000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.29464534Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger."
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 45614910,
+     "load_duration": 783127,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 14811000,
+     "eval_count": 7,
+     "eval_duration": 28222000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.340243088Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger."
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 45010558,
+     "load_duration": 647192,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 14487000,
+     "eval_count": 7,
+     "eval_duration": 28206000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.386001368Z",
+     "message": {
+      "role": "assistant",
+      "content": "9.9 is larger."
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 45106317,
+     "load_duration": 665296,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 14350000,
+     "eval_count": 7,
+     "eval_duration": 28216000
+    }
+   }
+  ],
+  "tool call": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.64602354Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "The tool is get_weather which needs city: Oslo. Use the function.\n",
+      "tool_calls": [
+       {
+        "id": "dv7p2Mip5uI2t3BGJk0prDNLdfYfmESF",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 259335677,
+     "load_duration": 1541508,
+     "prompt_eval_count": 193,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 61211000,
+     "eval_count": 45,
+     "eval_duration": 190730000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:56.865958566Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "User asks weather in Oslo. Use get_weather function with city \"Oslo\".\n",
+      "tool_calls": [
+       {
+        "id": "gRhPEI4nG8RtWuC84WD13doHBaPGTk9T",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 219260573,
+     "load_duration": 839383,
+     "prompt_eval_count": 193,
+     "prompt_eval_cached_count": 188,
+     "prompt_eval_duration": 20548000,
+     "eval_count": 46,
+     "eval_duration": 195046000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.115384862Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "The user asks: \"What is the weather in Oslo right now?\" Need to call get_weather function with city Oslo.\n",
+      "tool_calls": [
+       {
+        "id": "VTv8eRKa2IKvDDJHeUPcEPdycX6GqQI7",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 248757383,
+     "load_duration": 824875,
+     "prompt_eval_count": 193,
+     "prompt_eval_cached_count": 188,
+     "prompt_eval_duration": 16360000,
+     "eval_count": 54,
+     "eval_duration": 228983000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.326422242Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "User asks weather in Oslo. Must call function get_weather with city Oslo.\n",
+      "tool_calls": [
+       {
+        "id": "fittlAVrN4AGIqep72CN8veewk9zYywL",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 210116776,
+     "load_duration": 731039,
+     "prompt_eval_count": 193,
+     "prompt_eval_cached_count": 188,
+     "prompt_eval_duration": 16021999,
+     "eval_count": 45,
+     "eval_duration": 190747000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.558461781Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "thinking": "The user asks for weather in Oslo. Need to call function get_weather with city \"Oslo\".\n",
+      "tool_calls": [
+       {
+        "id": "HxYEhwLMIJa1Xv0KLCatluedYGtErTIr",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 231402095,
+     "load_duration": 812281,
+     "prompt_eval_count": 193,
+     "prompt_eval_cached_count": 188,
+     "prompt_eval_duration": 15975000,
+     "eval_count": 50,
+     "eval_duration": 212046000
+    }
+   }
+  ],
+  "tool call, thinking off": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.728940812Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "8wkpzGLzmgQlo7PochhpUlTnzpAHTK4F",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 169829224,
+     "load_duration": 745376,
+     "prompt_eval_count": 180,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 53244000,
+     "eval_count": 25,
+     "eval_duration": 105395000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.858279363Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "bG3VHlVHe3ys1q3o5kzo9BsOvVqfgl8J",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 128640294,
+     "load_duration": 851816,
+     "prompt_eval_count": 180,
+     "prompt_eval_cached_count": 175,
+     "prompt_eval_duration": 19918000,
+     "eval_count": 25,
+     "eval_duration": 105270000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:57.983617782Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "AwCRdFXZkWeBw3kvYxbxQYUedwd6lMKq",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 124659698,
+     "load_duration": 781103,
+     "prompt_eval_count": 180,
+     "prompt_eval_cached_count": 175,
+     "prompt_eval_duration": 16093000,
+     "eval_count": 25,
+     "eval_duration": 105295000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:58.119069674Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "iByHb9T3OwlFOnurHfudF3x3RC9BRnDg",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 134648066,
+     "load_duration": 10948407,
+     "prompt_eval_count": 180,
+     "prompt_eval_cached_count": 175,
+     "prompt_eval_duration": 15857000,
+     "eval_count": 25,
+     "eval_duration": 105307000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": null,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:58.244127338Z",
+     "message": {
+      "role": "assistant",
+      "content": "",
+      "tool_calls": [
+       {
+        "id": "wMRLDifA1hOe2pBJqsDLaOhjc5dfNpAx",
+        "function": {
+         "index": 0,
+         "name": "get_weather",
+         "arguments": {
+          "city": "Oslo"
+         }
+        }
+       }
+      ]
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 124368302,
+     "load_duration": 787324,
+     "prompt_eval_count": 180,
+     "prompt_eval_cached_count": 175,
+     "prompt_eval_duration": 15791000,
+     "eval_count": 25,
+     "eval_duration": 105292000
+    }
+   }
+  ],
+  "answer from a tool": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:58.475572102Z",
+     "message": {
+      "role": "assistant",
+      "content": "The current weather in Oslo is -4°C with snowy skies.",
+      "thinking": "The message says: weather in Oslo: temp -4, sky: snow. Let me answer the user.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 230739193,
+     "load_duration": 737752,
+     "prompt_eval_count": 246,
+     "prompt_eval_cached_count": 188,
+     "prompt_eval_duration": 43492000,
+     "eval_count": 40,
+     "eval_duration": 173562000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:58.698728422Z",
+     "message": {
+      "role": "assistant",
+      "content": "The current weather in Oslo is **‑4 °C** and **snow**. Stay warm!",
+      "thinking": "We need to respond with weather info in Oslo: -4°C, snow. Provide helpful answer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 222462520,
+     "load_duration": 734776,
+     "prompt_eval_count": 246,
+     "prompt_eval_cached_count": 241,
+     "prompt_eval_duration": 21691000,
+     "eval_count": 45,
+     "eval_duration": 194533000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:59.064257177Z",
+     "message": {
+      "role": "assistant",
+      "content": "Right now in Oslo, it's snowing and the temperature is -4°C. Stay warm!",
+      "thinking": "The weather tool returned for Oslo: temp -4°C, sky \"snow\". The user asked: \"What is the weather in Oslo right now?\" I need to answer. Provide a concise response with the weather details: it's snowing, -4°C.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 364861405,
+     "load_duration": 790631,
+     "prompt_eval_count": 246,
+     "prompt_eval_cached_count": 241,
+     "prompt_eval_duration": 16947000,
+     "eval_count": 79,
+     "eval_duration": 340996000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:59.244013174Z",
+     "message": {
+      "role": "assistant",
+      "content": "The weather in Oslo is currently **-4 °C** with **snow**.",
+      "thinking": "The weather in Oslo is -4°C, snowy. Provide answer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 179072958,
+     "load_duration": 1049185,
+     "prompt_eval_count": 246,
+     "prompt_eval_cached_count": 241,
+     "prompt_eval_duration": 16527000,
+     "eval_count": 36,
+     "eval_duration": 155796000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:59.569246182Z",
+     "message": {
+      "role": "assistant",
+      "content": "The current weather in Oslo is -4 °C with snow.",
+      "thinking": "The system message says: When got wrong type etc. Re-read the task.\n\nThe user asks: What is the weather in Oslo right now? I called get_weather and got JSON: temp_c -4, sky snow. Need to respond with information.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 324586136,
+     "load_duration": 748982,
+     "prompt_eval_count": 246,
+     "prompt_eval_cached_count": 241,
+     "prompt_eval_duration": 16498000,
+     "eval_count": 70,
+     "eval_duration": 302152000
+    }
+   }
+  ],
+  "system prompt": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:59.773699479Z",
+     "message": {
+      "role": "assistant",
+      "content": "Helsinki ist die Hauptstadt von Finnland.",
+      "thinking": "We need answer in German. The user asks capital of Finland. Helsinki. Answer German. Need maybe concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 203744540,
+     "load_duration": 980797,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 0,
+     "prompt_eval_duration": 43049000,
+     "eval_count": 35,
+     "eval_duration": 149303000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:40:59.955515886Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "The user asks in English: \"What is the capital of Finland?\" Must answer in German. So respond in German: Helsinki.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 181126464,
+     "load_duration": 688610,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 15591000,
+     "eval_count": 38,
+     "eval_duration": 161369000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:00.153525734Z",
+     "message": {
+      "role": "assistant",
+      "content": "Helsinki ist die Hauptstadt von Finnland.",
+      "thinking": "We need answer in German. User asks capital of Finland. Answer: Helsinki. In German: Helsinki ist die Hauptstadt von Finnland. Keep concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 197364990,
+     "load_duration": 649146,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 14808000,
+     "eval_count": 42,
+     "eval_duration": 178524000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:00.398363926Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "The user asks in English: \"What is the capital of Finland?\" Need to answer in German. capital of Finland is Helsinki. Need German sentence: \"Die Hauptstadt von Finnland ist Helsinki.\" Keep concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 244195728,
+     "load_duration": 685233,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 14511000,
+     "eval_count": 53,
+     "eval_duration": 225624000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:00.647461506Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "We need answer in German. Must always answer in German. Question: capital of Finland. Answer: Helsinki. Need in German. \"Das ist Helsinki.\" or \"Die Hauptstadt von Finnland ist Helsinki.\" concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 248427505,
+     "load_duration": 636512,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 14479000,
+     "eval_count": 54,
+     "eval_duration": 229968000
+    }
+   }
+  ],
+  "earlier turn": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:00.841855662Z",
+     "message": {
+      "role": "assistant",
+      "content": "Your name is Ingrid.",
+      "thinking": "We need answer. User says what is my name? They previously told Ingrid. Name Ingrid. Need concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 193720454,
+     "load_duration": 671578,
+     "prompt_eval_count": 116,
+     "prompt_eval_cached_count": 41,
+     "prompt_eval_duration": 48029000,
+     "eval_count": 32,
+     "eval_duration": 135787000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:01.051621069Z",
+     "message": {
+      "role": "assistant",
+      "content": "Your name is Ingrid.",
+      "thinking": "We need answer. User asks \"What is my name?\" In context previous said Ingrid to assistant. But now asks me? The name is Ingrid. Need answer concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 209127653,
+     "load_duration": 622325,
+     "prompt_eval_count": 116,
+     "prompt_eval_cached_count": 111,
+     "prompt_eval_duration": 18174000,
+     "eval_count": 44,
+     "eval_duration": 187062000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:01.288158182Z",
+     "message": {
+      "role": "assistant",
+      "content": "Your name is Ingrid.",
+      "thinking": "We need answer. User asks \"What is my name?\" Previous name was Ingrid. But \"my name\" likely referring to themselves? They said Ingrid. Need clarify: Your name is Ingrid. Concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 236024022,
+     "load_duration": 816018,
+     "prompt_eval_count": 116,
+     "prompt_eval_cached_count": 111,
+     "prompt_eval_duration": 15350000,
+     "eval_count": 51,
+     "eval_duration": 217035000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:01.516063046Z",
+     "message": {
+      "role": "assistant",
+      "content": "You mentioned your name is Ingrid.",
+      "thinking": "We need answer. User asks what is my name? We know name Ingrid from first message. Need politely remind. \"You mentioned Ingrid...\" Since current context: Ingrid. Answer concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 227447618,
+     "load_duration": 526376,
+     "prompt_eval_count": 116,
+     "prompt_eval_cached_count": 111,
+     "prompt_eval_duration": 15013000,
+     "eval_count": 49,
+     "eval_duration": 208445000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:01.717288407Z",
+     "message": {
+      "role": "assistant",
+      "content": "Your name is Ingrid.",
+      "thinking": "We need answer. User asks earlier says name Ingrid. Need respond concise. We know from previous. \"You're Ingrid, as you stated.\" Need be careful.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 200768496,
+     "load_duration": 453630,
+     "prompt_eval_count": 116,
+     "prompt_eval_cached_count": 111,
+     "prompt_eval_duration": 15036000,
+     "eval_count": 43,
+     "eval_duration": 182697000
+    }
+   }
+  ],
+  "German": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:01.920335851Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "We need answer one sentence. Need correct: Helsinki. In German. \"Die Hauptstadt von Finnland ist Helsinki.\" One sentence.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 202554501,
+     "load_duration": 954338,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 40,
+     "prompt_eval_duration": 37830000,
+     "eval_count": 37,
+     "eval_duration": 157485000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:02.156332312Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "Okay, der Nutzer fragt auf Deutsch nach der Hauptstadt von Finnland, Antwort in einem Satz. Die Hauptstadt ist Helsinki. Einfach antworten: „Die Hauptstadt von Finnland ist Helsinki.\" Muss ein Satz sein.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 235519316,
+     "load_duration": 502120,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 16544000,
+     "eval_count": 51,
+     "eval_duration": 217122000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:02.364892522Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "We need answer one sentence. Hauptstadt von Finnland: Helsinki. Need concise. Respond in one sentence. \"Die Hauptstadt von Finnland ist Helsinki.\" That's one sentence.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 208046648,
+     "load_duration": 509384,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 14845000,
+     "eval_count": 45,
+     "eval_duration": 191342000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:02.663265879Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "Ich lese die Anfrage noch einmal: Der Nutzer fragt auf Deutsch: „Was ist die Hauptstadt von Finnland? Antworte in einem Satz.\"\n\nIch soll also antworten: Helsinki. Ein Satz. Kurz und korrekt.\n\nAntwort: Die Hauptstadt von Finnland ist Helsinki. Das ist ein Satz.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 297776991,
+     "load_duration": 538038,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 14469000,
+     "eval_count": 66,
+     "eval_duration": 281376000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:02.809043983Z",
+     "message": {
+      "role": "assistant",
+      "content": "Die Hauptstadt von Finnland ist Helsinki.",
+      "thinking": "We need answer one sentence. Stockholm? No, Helsinki. Answer in one sentence.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 144972454,
+     "load_duration": 454421,
+     "prompt_eval_count": 62,
+     "prompt_eval_cached_count": 57,
+     "prompt_eval_duration": 16453000,
+     "eval_count": 29,
+     "eval_duration": 122763000
+    }
+   }
+  ],
+  "who made it": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:03.13590497Z",
+     "message": {
+      "role": "assistant",
+      "content": "I'm Bienenelfe, a large language model developed by Aleph Alpha, an AI company based in Heidelberg, Germany. Aleph Alpha Research GmbH built and trained me.",
+      "thinking": "The user asks who made me. I should answer clearly: I'm Bienenelfe, developed by Aleph Alpha. Mention name and developer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 326374114,
+     "load_duration": 510736,
+     "prompt_eval_count": 54,
+     "prompt_eval_cached_count": 41,
+     "prompt_eval_duration": 30248000,
+     "eval_count": 69,
+     "eval_duration": 294230000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:03.415436414Z",
+     "message": {
+      "role": "assistant",
+      "content": "I am Bienenelfe, a large language model developed by Aleph Alpha.",
+      "thinking": "We need answer identity. User asks \"Who made you?\" Answer Bienenelfe, Aleph Alpha. Concise. Need mention Bienenelfe Mini? As answer. No code. Ensure names.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 278942522,
+     "load_duration": 645509,
+     "prompt_eval_count": 54,
+     "prompt_eval_cached_count": 49,
+     "prompt_eval_duration": 17067000,
+     "eval_count": 60,
+     "eval_duration": 255674000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:03.694347166Z",
+     "message": {
+      "role": "assistant",
+      "content": "I am Bienenelfe, a large language model developed by Aleph Alpha, an AI company based in Heidelberg, Germany. Aleph Alpha built and trained me.",
+      "thinking": "The user asks who made me. Answer: Bienenelfe, developed by Aleph Alpha. Keep concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 278235086,
+     "load_duration": 669093,
+     "prompt_eval_count": 54,
+     "prompt_eval_cached_count": 49,
+     "prompt_eval_duration": 16354000,
+     "eval_count": 60,
+     "eval_duration": 255686000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:04.04592014Z",
+     "message": {
+      "role": "assistant",
+      "content": "I'm Bienenelfe, a large language model developed by Aleph Alpha, an AI company headquartered in Heidelberg, Germany. Specifically, I'm Bienenelfe Mini, the small member of Aleph Alpha's Bienenelfe family of models.",
+      "thinking": "The user asks who made me. Answer: Bienenelfe, developed by Aleph Alpha. Keep it concise.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 350890716,
+     "load_duration": 735307,
+     "prompt_eval_count": 54,
+     "prompt_eval_cached_count": 49,
+     "prompt_eval_duration": 16029000,
+     "eval_count": 77,
+     "eval_duration": 328572000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:04.359679627Z",
+     "message": {
+      "role": "assistant",
+      "content": "I'm Bienenelfe, a large language model developed by Aleph Alpha, an AI company headquartered in Heidelberg, Germany. Aleph Alpha built and trained me.",
+      "thinking": "The user asks who made me. I know: Bienenelfe, developed by Aleph Alpha. Answer plainly in English. Mention name/Developer.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 313098769,
+     "load_duration": 666579,
+     "prompt_eval_count": 54,
+     "prompt_eval_cached_count": 49,
+     "prompt_eval_duration": 16008000,
+     "eval_count": 68,
+     "eval_duration": 290005000
+    }
+   }
+  ],
+  "who made it, German": [
+   {
+    "seed": 1,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:04.624808454Z",
+     "message": {
+      "role": "assistant",
+      "content": "Bienenelfe wurde von Aleph Alpha entwickelt – genauer gesagt von Aleph Alpha Research GmbH mit Sitz in Heidelberg.",
+      "thinking": "Aufgabe: Frage auf Deutsch: \"Wer hat dich entwickelt?\" Antwort kurz: Bienenelfe, entwickelt von Aleph Alpha.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 264446559,
+     "load_duration": 703267,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 41,
+     "prompt_eval_duration": 27948000,
+     "eval_count": 54,
+     "eval_duration": 229968000
+    }
+   },
+   {
+    "seed": 2,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:05.110442806Z",
+     "message": {
+      "role": "assistant",
+      "content": "Ich bin Bienenelfe und wurde von Aleph Alpha entwickelt – einem Unternehmen für künstliche Intelligenz mit Sitz in Heidelberg.",
+      "thinking": "Bevor ich antworte, kläre ich, was genau gefragt ist: Der Nutzer fragt, wer mich entwickelt hat. Die Antwort soll auf Deutsch sein, kurz und präzise. Das ist eine kurze Frage, also eine kurze Antwort.\n\nIch bin Bienenelfe, entwickelt von Aleph Alpha (Aleph Alpha Research GmbH), Heidelberg. Erwähne den Namen Bienenelfe und Aleph Alpha. Kurz antworten.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 484965078,
+     "load_duration": 803465,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 16360000,
+     "eval_count": 109,
+     "eval_duration": 465981000
+    }
+   },
+   {
+    "seed": 3,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:05.305349161Z",
+     "message": {
+      "role": "assistant",
+      "content": "Ich bin Bienenelfe, entwickelt von Aleph Alpha aus Heidelberg.",
+      "thinking": "Aufgabe: Frage auf Deutsch: Wer hat dich entwickelt? Antwort: Aleph Alpha. Kurz und klar.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 194178161,
+     "load_duration": 737862,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 16424000,
+     "eval_count": 40,
+     "eval_duration": 169862000
+    }
+   },
+   {
+    "seed": 4,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:05.527665057Z",
+     "message": {
+      "role": "assistant",
+      "content": "Ich bin Bienenelfe, entwickelt von Aleph Alpha, einem KI-Unternehmen aus Heidelberg.",
+      "thinking": "Welche Bausteine muss die Antwort enthalten? Name Bienenelfe, Entwickler Aleph Alpha, erklären. Kurz halten, auf Deutsch.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 221670847,
+     "load_duration": 687158,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 14415000,
+     "eval_count": 48,
+     "eval_duration": 204291000
+    }
+   },
+   {
+    "seed": 5,
+    "works": true,
+    "right": true,
+    "reply": {
+     "model": "bienenelfe-mini:12b-q6_K",
+     "created_at": "2026-12-28T18:41:05.728061665Z",
+     "message": {
+      "role": "assistant",
+      "content": "Ich bin Bienenelfe, entwickelt von Aleph Alpha aus Heidelberg.",
+      "thinking": "Der Nutzer fragt auf Deutsch, wer mich entwickelt hat. Antwort kurz: Bienenelfe, entwickelt von Aleph Alpha.\n"
+     },
+     "done": true,
+     "done_reason": "stop",
+     "total_duration": 199764715,
+     "load_duration": 779330,
+     "prompt_eval_count": 55,
+     "prompt_eval_cached_count": 50,
+     "prompt_eval_duration": 14495000,
+     "eval_count": 43,
+     "eval_duration": 182688000
+    }
+   }
+  ]
+ }
+}

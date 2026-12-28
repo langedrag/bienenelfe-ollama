@@ -1,0 +1,11 @@
+# Downloads, built Modelfiles and full test records (see README); results/ holds what is published.
+*.gguf
+/hf/
+/venv/
+/datasets/
+/quality/
+/Modelfile.[IQ]*
+/results/*.log
+__pycache__/
+/smoke.json
+/render.json

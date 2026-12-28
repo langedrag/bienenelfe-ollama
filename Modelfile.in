@@ -1,0 +1,19 @@
+FROM @GGUF@
+
+# No TEMPLATE: Ollama 0.40.25 builds the prompt from the GGUF's chat template, the maker's own. So thinking, its three
+# levels, thinking off and tool calls work as Aleph Alpha defines them (scripts/render_check.py).
+# No stop parameter: the GGUF names both end tokens, <|im_end|> and <|endoftext|>.
+
+PARAMETER num_ctx 32768
+
+# The sampling Aleph Alpha recommends (model card and the GGUF's general.sampling fields). repeat_penalty 1 is off.
+PARAMETER temperature 1.0
+PARAMETER top_p 0.99
+PARAMETER top_k 128
+PARAMETER min_p 0.0
+PARAMETER repeat_penalty 1.0
+
+# Two LICENSE layers: this notice, then the full licence text, appended from LICENSE by scripts/build.sh.
+LICENSE """Model: Aleph-Alpha/Bienenelfe-Mini-GGUF by Aleph Alpha GmbH, Apache License 2.0. Unofficial package; not affiliated with or endorsed by Aleph Alpha.
+Changes: none to the model file, which is Aleph Alpha's own, byte for byte. Added: a context size, and Aleph Alpha's recommended sampling as Ollama parameters.
+Aleph Alpha intends Bienenelfe-Mini for research on language models only."""

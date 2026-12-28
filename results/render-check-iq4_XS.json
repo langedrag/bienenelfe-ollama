@@ -1,0 +1,72 @@
+{
+ "thinking (default)": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 60,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "thinking low": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 55,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to low. Think briefly through only the essential steps in the user's language, then proceed directly to the answer.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to low. Think briefly through only the essential steps in the user's language, then proceed directly to the answer.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "thinking medium": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 58,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to medium. Think through the task methodically in the user's language, check key assumptions, and provide a well-supported answer.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to medium. Think through the task methodically in the user's language, check key assumptions, and provide a well-supported answer.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "thinking high": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 60,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "thinking off": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 47,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning is disabled. Proceed straight to answering according to the user's instructions.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning is disabled. Proceed straight to answering according to the user's instructions.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n"
+ },
+ "system": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 64,
+  "transformers": "<|im_start|>system\nAnswer in German.\n\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\nAnswer in German.\n\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nWas ist 17 × 24?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "several turns": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 81,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nMy name is Ingrid.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nNice to meet you, Ingrid.<|im_end|>\n<|im_start|>user\nWhat is my name?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nMy name is Ingrid.<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\nNice to meet you, Ingrid.<|im_end|>\n<|im_start|>user\nWhat is my name?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "earlier reasoning": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 84,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nMy name is Ingrid.<|im_end|>\n<|im_start|>assistant\n<think>\nGreet her.\n</think>\n\nNice to meet you, Ingrid.<|im_end|>\n<|im_start|>user\nWhat is my name?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.<|im_end|>\n<|im_start|>user\nMy name is Ingrid.<|im_end|>\n<|im_start|>assistant\n<think>\nGreet her.\n</think>\n\nNice to meet you, Ingrid.<|im_end|>\n<|im_start|>user\nWhat is my name?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "tools": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 188,
+  "transformers": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"]}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call><|im_end|>\n<|im_start|>user\nWetter in Heidelberg?<|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"]}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call><|im_end|>\n<|im_start|>user\nWetter in Heidelberg?<|im_end|>\n<|im_start|>assistant\n"
+ },
+ "tool answer": {
+  "same_text": true,
+  "same_tokens": true,
+  "tokens": 237,
+  "transformers": "<|im_start|>system\nBe brief.\n\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"]}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call><|im_end|>\n<|im_start|>user\nWetter in Heidelberg?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Heidelberg\"}}\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\n{\"temp_c\": 7}\n</tool_response><|im_end|>\n<|im_start|>assistant\n",
+  "ollama": "<|im_start|>system\nBe brief.\n\n# Reasoning effort\n\nReasoning effort is set to high. Think carefully through the task in the user's language, validate key assumptions, consider plausible alternatives, and prioritize correctness and clarity.\n\n# Tools\n\nYou may call one or more functions to assist with the user query.\n\nYou are provided with function signatures within <tools></tools> XML tags:\n<tools>\n{\"type\": \"function\", \"function\": {\"name\": \"get_weather\", \"description\": \"Current weather for a city.\", \"parameters\": {\"type\": \"object\", \"properties\": {\"city\": {\"type\": \"string\"}}, \"required\": [\"city\"]}}}\n</tools>\n\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\n<tool_call>\n{\"name\": <function-name>, \"arguments\": <args-json-object>}\n</tool_call><|im_end|>\n<|im_start|>user\nWetter in Heidelberg?<|im_end|>\n<|im_start|>assistant\n<think>\n\n</think>\n\n<tool_call>\n{\"name\": \"get_weather\", \"arguments\": {\"city\": \"Heidelberg\"}}\n</tool_call><|im_end|>\n<|im_start|>user\n<tool_response>\n{\"temp_c\": 7}\n</tool_response><|im_end|>\n<|im_start|>assistant\n"
+ }
+}

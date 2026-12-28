@@ -1,0 +1,61 @@
+{
+ "card": "NVIDIA GeForce RTX 3090, driver 620.70.10",
+ "ollama": "0.40.25",
+ "card_memory_mib": "nvidia-smi, the llama-server process",
+ "rows": [
+  {
+   "model": "bienenelfe-mini:12b-iq4_XS",
+   "num_ctx": 32768,
+   "card_memory_mib": 7040,
+   "ollama_ps_size": 6715384791,
+   "ollama_ps_size_vram": 6715384791,
+   "tokens": 289,
+   "tokens_per_second": 230.8
+  },
+  {
+   "model": "bienenelfe-mini:12b-iq4_XS",
+   "num_ctx": 262144,
+   "card_memory_mib": 10362,
+   "ollama_ps_size": 7850499768,
+   "ollama_ps_size_vram": 7850499768,
+   "tokens": 289,
+   "tokens_per_second": 235.6
+  },
+  {
+   "model": "bienenelfe-mini:12b-q4_K_M",
+   "num_ctx": 32768,
+   "card_memory_mib": 8404,
+   "ollama_ps_size": 8143314616,
+   "ollama_ps_size_vram": 8143314616,
+   "tokens": 313,
+   "tokens_per_second": 236.0
+  },
+  {
+   "model": "bienenelfe-mini:12b-q4_K_M",
+   "num_ctx": 262144,
+   "card_memory_mib": 11726,
+   "ollama_ps_size": 9278429593,
+   "ollama_ps_size_vram": 9278429593,
+   "tokens": 313,
+   "tokens_per_second": 237.6
+  },
+  {
+   "model": "bienenelfe-mini:12b-q6_K",
+   "num_ctx": 32768,
+   "card_memory_mib": 11010,
+   "ollama_ps_size": 10877088563,
+   "ollama_ps_size_vram": 10877088563,
+   "tokens": 1024,
+   "tokens_per_second": 227.9
+  },
+  {
+   "model": "bienenelfe-mini:12b-q6_K",
+   "num_ctx": 262144,
+   "card_memory_mib": 13698,
+   "ollama_ps_size": 11346850611,
+   "ollama_ps_size_vram": 11346850611,
+   "tokens": 1024,
+   "tokens_per_second": 232.2
+  }
+ ]
+}

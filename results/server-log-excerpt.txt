@@ -1,0 +1,9 @@
+time=2026-12-28T20:52:27.425+01:00 level=INFO source=images.go:431 msg="template selection" model=registry.ollama.ai/library/bienenelfe-mini:12b-q4_K_M selected=gguf_chat_template renderer="" parser="" go_template=null chat_template="[tools thinking completion]" harmony=null renderer_parser=null
+time=2026-12-28T20:52:16.879+01:00 level=INFO source=llama_server.go:580 msg="starting llama-server" cmd="/usr/local/lib/ollama/llama-server --model <store>/blobs/sha256-3a78395348400a418bcd308401c8092ece5f352810a46087382c6b4057feb25c --port 37173 --host 127.0.0.1 --no-webui --offline -c 32768 -np 1 --log-verbosity 4 --no-log-prefix --no-log-timestamps --flash-attn auto -b 1024 -ub 1024 --context-shift --keep 4"
+print_info: file type   = Q4_K - Medium
+llama_model_loader: - kv   0:                       general.architecture str              = bienenelfe1
+resolve_fused_ops: Flash Attention enabled
+llama_kv_cache_iswa: creating non-SWA KV cache, size = 32768 cells
+srv          init: chat template supports preserving reasoning, it is enabled by default (may use more tokens, disable via --no-reasoning-preserve)
+srv          init: preserve_reasoning kwarg: true
+srv          init: init: chat template, thinking = 1

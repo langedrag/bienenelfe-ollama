@@ -1,0 +1,3 @@
+acd027eaba732127810321f9d0a3a41a91c5ed2e835edcea6163dfa926f42324  Bienenelfe-Mini-IQ4_XS.gguf
+3a78395348400a418bcd308401c8092ece5f352810a46087382c6b4057feb25c  Bienenelfe-Mini-Q4_K_M.gguf
+baa00d4a5c69996c809f94d8035f79d62cbc6c41b6f3559e7693c11acee1a022  Bienenelfe-Mini-Q6_K.gguf

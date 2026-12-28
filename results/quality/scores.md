@@ -1,0 +1,9 @@
+| bienenelfe-mini-12b-q4-k-m | 93/100 | 94/100 | 97/100 | 0.6 | 134 |
+| bienenelfe-mini-12b-q4-k-m-off | 80/100 | 63/100 | 92/100 | 0.1 | 2 |
+| bienenelfe-mini-12b-q6-k | 96/100 | 96/100 | 96/100 | 0.6 | 130 |
+| bienenelfe-mini-12b-q6-k-off | 82/100 | 77/100 | 95/100 | 0.2 | 2 |
+| bienenelfe-mini-12b-q4-k-m-low | 93/100 | 93/100 | 96/100 | 0.4 | 85 |
+| hf-co-aleph-alpha-bienenelfe-mini-gguf-q4-k-m | 93/100 | 96/100 | 95/100 | 0.4 | 86 |
+| hf-co-aleph-alpha-bienenelfe-mini-gguf-q4-k-m-off | 79/100 | 66/100 | 94/100 | 0.4 | 90 |
+| bienenelfe-mini-12b-iq4-xs | 97/100 | 95/100 | 97/100 | 0.7 | 154 |
+| bienenelfe-mini-12b-iq4-xs-off | 80/100 | 74/100 | 96/100 | 0.1 | 2 |

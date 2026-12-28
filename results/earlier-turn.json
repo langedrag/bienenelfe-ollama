@@ -1,0 +1,1002 @@
+[
+ {
+  "index": 0,
+  "kept": true,
+  "right": true,
+  "answer_end": "18",
+  "gold": "18",
+  "thought": true,
+  "tokens": 244,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 0,
+  "kept": false,
+  "right": true,
+  "answer_end": "18",
+  "gold": "18",
+  "thought": true,
+  "tokens": 185,
+  "prompt_tokens": 149
+ },
+ {
+  "index": 26,
+  "kept": true,
+  "right": true,
+  "answer_end": "243",
+  "gold": "243",
+  "thought": true,
+  "tokens": 195,
+  "prompt_tokens": 158
+ },
+ {
+  "index": 26,
+  "kept": false,
+  "right": true,
+  "answer_end": "243",
+  "gold": "243",
+  "thought": true,
+  "tokens": 175,
+  "prompt_tokens": 154
+ },
+ {
+  "index": 52,
+  "kept": true,
+  "right": true,
+  "answer_end": "hs \\(\\frac12\\) pound, so \\(7.5 \\div \\frac12 = 15\\) toys.\n\n15",
+  "gold": "15",
+  "thought": true,
+  "tokens": 249,
+  "prompt_tokens": 151
+ },
+ {
+  "index": 52,
+  "kept": false,
+  "right": true,
+  "answer_end": "15",
+  "gold": "15",
+  "thought": true,
+  "tokens": 252,
+  "prompt_tokens": 147
+ },
+ {
+  "index": 79,
+  "kept": true,
+  "right": true,
+  "answer_end": "$70",
+  "gold": "70",
+  "thought": true,
+  "tokens": 56,
+  "prompt_tokens": 137
+ },
+ {
+  "index": 79,
+  "kept": false,
+  "right": true,
+  "answer_end": "70",
+  "gold": "70",
+  "thought": true,
+  "tokens": 86,
+  "prompt_tokens": 133
+ },
+ {
+  "index": 105,
+  "kept": true,
+  "right": true,
+  "answer_end": "20",
+  "gold": "20",
+  "thought": true,
+  "tokens": 95,
+  "prompt_tokens": 119
+ },
+ {
+  "index": 105,
+  "kept": false,
+  "right": true,
+  "answer_end": "× 5 = 15 cookies. Together they eat 5 + 15 = 20 cookies.\n\n20",
+  "gold": "20",
+  "thought": true,
+  "tokens": 89,
+  "prompt_tokens": 115
+ },
+ {
+  "index": 131,
+  "kept": true,
+  "right": true,
+  "answer_end": "ture = $500 - $60 = $440  \nTotal = $500 + $440 = $940  \n\n940",
+  "gold": "940",
+  "thought": true,
+  "tokens": 135,
+  "prompt_tokens": 123
+ },
+ {
+  "index": 131,
+  "kept": false,
+  "right": true,
+  "answer_end": " \nJune: $500 − $60 = $440  \nTotal: $500 + $440 = $940  \n\n940",
+  "gold": "940",
+  "thought": true,
+  "tokens": 120,
+  "prompt_tokens": 119
+ },
+ {
+  "index": 158,
+  "kept": true,
+  "right": true,
+  "answer_end": "34",
+  "gold": "34",
+  "thought": true,
+  "tokens": 60,
+  "prompt_tokens": 140
+ },
+ {
+  "index": 158,
+  "kept": false,
+  "right": true,
+  "answer_end": "4×$1.5 = $6  \n2×$4 = $8  \nTotal = $6 + $8 + $20 = $34  \n\n34",
+  "gold": "34",
+  "thought": true,
+  "tokens": 99,
+  "prompt_tokens": 136
+ },
+ {
+  "index": 184,
+  "kept": true,
+  "right": true,
+  "answer_end": "((3/6)^2 = 25\\%\\).  \nDifference: \\(50\\% - 25\\% = 25\\%\\).\n\n25",
+  "gold": "25",
+  "thought": true,
+  "tokens": 1172,
+  "prompt_tokens": 129
+ },
+ {
+  "index": 184,
+  "kept": false,
+  "right": false,
+  "answer_end": " = \\(1/4 = 25\\%\\).  \nA is \\(100\\%\\) more likely than B.\n\n100",
+  "gold": "25",
+  "thought": true,
+  "tokens": 1846,
+  "prompt_tokens": 125
+ },
+ {
+  "index": 211,
+  "kept": true,
+  "right": true,
+  "answer_end": "Jerry has 4 red chickens.\n\nFinal answer is 4.",
+  "gold": "4",
+  "thought": true,
+  "tokens": 151,
+  "prompt_tokens": 145
+ },
+ {
+  "index": 211,
+  "kept": false,
+  "right": true,
+  "answer_end": "red chickens: 4\n\n4",
+  "gold": "4",
+  "thought": true,
+  "tokens": 167,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 237,
+  "kept": true,
+  "right": true,
+  "answer_end": "$90",
+  "gold": "90",
+  "thought": true,
+  "tokens": 60,
+  "prompt_tokens": 133
+ },
+ {
+  "index": 237,
+  "kept": false,
+  "right": true,
+  "answer_end": "Johnny had 30 × 3 = 90 dollars.\n\n90",
+  "gold": "90",
+  "thought": true,
+  "tokens": 190,
+  "prompt_tokens": 129
+ },
+ {
+  "index": 263,
+  "kept": true,
+  "right": true,
+  "answer_end": "8",
+  "gold": "8",
+  "thought": true,
+  "tokens": 97,
+  "prompt_tokens": 142
+ },
+ {
+  "index": 263,
+  "kept": false,
+  "right": true,
+  "answer_end": "8",
+  "gold": "8",
+  "thought": true,
+  "tokens": 121,
+  "prompt_tokens": 138
+ },
+ {
+  "index": 290,
+  "kept": true,
+  "right": true,
+  "answer_end": "mes less than all medals, total medals = 39 × 10 = 390.\n\n390",
+  "gold": "390",
+  "thought": true,
+  "tokens": 452,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 290,
+  "kept": false,
+  "right": true,
+  "answer_end": "dals given out, so the total is \\(39 \\times 10 = 390\\).\n\n390",
+  "gold": "390",
+  "thought": true,
+  "tokens": 472,
+  "prompt_tokens": 149
+ },
+ {
+  "index": 316,
+  "kept": true,
+  "right": true,
+  "answer_end": "156",
+  "gold": "156",
+  "thought": true,
+  "tokens": 568,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 316,
+  "kept": false,
+  "right": true,
+  "answer_end": "ghs 2 kg, so total weight is \\(78 \\times 2 = 156\\) kgs.\n\n156",
+  "gold": "156",
+  "thought": true,
+  "tokens": 857,
+  "prompt_tokens": 149
+ },
+ {
+  "index": 342,
+  "kept": true,
+  "right": true,
+  "answer_end": "87",
+  "gold": "87",
+  "thought": true,
+  "tokens": 390,
+  "prompt_tokens": 150
+ },
+ {
+  "index": 342,
+  "kept": false,
+  "right": true,
+  "answer_end": "Laurel has 24 + 48 + 15 = 87 outfits.\n\n87",
+  "gold": "87",
+  "thought": true,
+  "tokens": 327,
+  "prompt_tokens": 146
+ },
+ {
+  "index": 369,
+  "kept": true,
+  "right": true,
+  "answer_end": "s × $12 = $132.  \nTotal: $1,056 + $10 + $132 = $1,198.\n\n1198",
+  "gold": "1198",
+  "thought": true,
+  "tokens": 1100,
+  "prompt_tokens": 182
+ },
+ {
+  "index": 369,
+  "kept": false,
+  "right": true,
+  "answer_end": "1198",
+  "gold": "1198",
+  "thought": true,
+  "tokens": 1157,
+  "prompt_tokens": 178
+ },
+ {
+  "index": 395,
+  "kept": true,
+  "right": true,
+  "answer_end": "38",
+  "gold": "38",
+  "thought": true,
+  "tokens": 539,
+  "prompt_tokens": 162
+ },
+ {
+  "index": 395,
+  "kept": false,
+  "right": true,
+  "answer_end": "38",
+  "gold": "38",
+  "thought": true,
+  "tokens": 241,
+  "prompt_tokens": 158
+ },
+ {
+  "index": 422,
+  "kept": true,
+  "right": true,
+  "answer_end": " \\(10 \\times 14 = 140\\)\n\nTotal: \\(48 + 96 + 140 = 284\\)\n\n284",
+  "gold": "284",
+  "thought": true,
+  "tokens": 632,
+  "prompt_tokens": 165
+ },
+ {
+  "index": 422,
+  "kept": false,
+  "right": true,
+  "answer_end": "284",
+  "gold": "284",
+  "thought": true,
+  "tokens": 516,
+  "prompt_tokens": 161
+ },
+ {
+  "index": 448,
+  "kept": true,
+  "right": true,
+  "answer_end": ".\n\nCost: \\(576\\) dollars.\n\nProfit: \\(1115 - 576 = 539\\)\n\n539",
+  "gold": "539",
+  "thought": true,
+  "tokens": 273,
+  "prompt_tokens": 157
+ },
+ {
+  "index": 448,
+  "kept": false,
+  "right": true,
+  "answer_end": "539",
+  "gold": "539",
+  "thought": true,
+  "tokens": 346,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 474,
+  "kept": true,
+  "right": true,
+  "answer_end": " one-fourth of the class.\n\nTotal students = 20 × 4 = 80.\n\n80",
+  "gold": "80",
+  "thought": true,
+  "tokens": 97,
+  "prompt_tokens": 128
+ },
+ {
+  "index": 474,
+  "kept": false,
+  "right": true,
+  "answer_end": "epresent one-fourth of the total.  \nTotal = 20 × 4 = 80.\n\n80",
+  "gold": "80",
+  "thought": true,
+  "tokens": 98,
+  "prompt_tokens": 124
+ },
+ {
+  "index": 501,
+  "kept": true,
+  "right": true,
+  "answer_end": "273",
+  "gold": "273",
+  "thought": true,
+  "tokens": 107,
+  "prompt_tokens": 150
+ },
+ {
+  "index": 501,
+  "kept": false,
+  "right": true,
+  "answer_end": "273",
+  "gold": "273",
+  "thought": true,
+  "tokens": 124,
+  "prompt_tokens": 146
+ },
+ {
+  "index": 527,
+  "kept": true,
+  "right": true,
+  "answer_end": "48 hours",
+  "gold": "48",
+  "thought": true,
+  "tokens": 669,
+  "prompt_tokens": 118
+ },
+ {
+  "index": 527,
+  "kept": false,
+  "right": true,
+  "answer_end": "5 people take 2 days, which is 48 hours.\n\n48",
+  "gold": "48",
+  "thought": true,
+  "tokens": 879,
+  "prompt_tokens": 114
+ },
+ {
+  "index": 553,
+  "kept": true,
+  "right": true,
+  "answer_end": "es total.  \nAdditional bottles needed: \\(140 - 48 = 92\\)\n\n92",
+  "gold": "92",
+  "thought": true,
+  "tokens": 190,
+  "prompt_tokens": 162
+ },
+ {
+  "index": 553,
+  "kept": false,
+  "right": true,
+  "answer_end": "8 bottles. So he needs 140 - 48 = 92 additional bottles.\n\n92",
+  "gold": "92",
+  "thought": true,
+  "tokens": 175,
+  "prompt_tokens": 158
+ },
+ {
+  "index": 580,
+  "kept": true,
+  "right": true,
+  "answer_end": "500",
+  "gold": "500",
+  "thought": true,
+  "tokens": 302,
+  "prompt_tokens": 144
+ },
+ {
+  "index": 580,
+  "kept": false,
+  "right": true,
+  "answer_end": "uals 104% of the set temperature, set 520 ÷ 1.04 = 500.\n\n500",
+  "gold": "500",
+  "thought": true,
+  "tokens": 418,
+  "prompt_tokens": 140
+ },
+ {
+  "index": 606,
+  "kept": true,
+  "right": true,
+  "answer_end": "6",
+  "gold": "6",
+  "thought": true,
+  "tokens": 1180,
+  "prompt_tokens": 145
+ },
+ {
+  "index": 606,
+  "kept": false,
+  "right": true,
+  "answer_end": "6",
+  "gold": "6",
+  "thought": true,
+  "tokens": 504,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 633,
+  "kept": true,
+  "right": true,
+  "answer_end": "5 hours\n\n**5**",
+  "gold": "5",
+  "thought": true,
+  "tokens": 158,
+  "prompt_tokens": 129
+ },
+ {
+  "index": 633,
+  "kept": false,
+  "right": true,
+  "answer_end": "5 hours  \nfinal answer: 5",
+  "gold": "5",
+  "thought": true,
+  "tokens": 152,
+  "prompt_tokens": 125
+ },
+ {
+  "index": 659,
+  "kept": true,
+  "right": true,
+  "answer_end": "3",
+  "gold": "3",
+  "thought": true,
+  "tokens": 323,
+  "prompt_tokens": 148
+ },
+ {
+  "index": 659,
+  "kept": false,
+  "right": true,
+  "answer_end": "3",
+  "gold": "3",
+  "thought": true,
+  "tokens": 280,
+  "prompt_tokens": 144
+ },
+ {
+  "index": 685,
+  "kept": true,
+  "right": true,
+  "answer_end": "14",
+  "gold": "14",
+  "thought": true,
+  "tokens": 109,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 685,
+  "kept": false,
+  "right": true,
+  "answer_end": "14",
+  "gold": "14",
+  "thought": true,
+  "tokens": 71,
+  "prompt_tokens": 137
+ },
+ {
+  "index": 712,
+  "kept": true,
+  "right": true,
+  "answer_end": "14",
+  "gold": "14",
+  "thought": true,
+  "tokens": 205,
+  "prompt_tokens": 132
+ },
+ {
+  "index": 712,
+  "kept": false,
+  "right": true,
+  "answer_end": "14",
+  "gold": "14",
+  "thought": true,
+  "tokens": 289,
+  "prompt_tokens": 128
+ },
+ {
+  "index": 738,
+  "kept": true,
+  "right": true,
+  "answer_end": ": 10 + 6 = 16.  \nClara has 20 - 16 = 4 more than Alice.  \n\n4",
+  "gold": "4",
+  "thought": true,
+  "tokens": 165,
+  "prompt_tokens": 126
+ },
+ {
+  "index": 738,
+  "kept": false,
+  "right": true,
+  "answer_end": "lice has 16 books. Clara has **4** more books than Alice.\n\n4",
+  "gold": "4",
+  "thought": true,
+  "tokens": 154,
+  "prompt_tokens": 122
+ },
+ {
+  "index": 765,
+  "kept": true,
+  "right": true,
+  "answer_end": "rge has 290 pears and 200 bananas, totaling 490 fruits.\n\n490",
+  "gold": "490",
+  "thought": true,
+  "tokens": 129,
+  "prompt_tokens": 116
+ },
+ {
+  "index": 765,
+  "kept": false,
+  "right": true,
+  "answer_end": "490",
+  "gold": "490",
+  "thought": true,
+  "tokens": 254,
+  "prompt_tokens": 112
+ },
+ {
+  "index": 791,
+  "kept": true,
+  "right": true,
+  "answer_end": "100",
+  "gold": "100",
+  "thought": true,
+  "tokens": 74,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 791,
+  "kept": false,
+  "right": true,
+  "answer_end": "100",
+  "gold": "100",
+  "thought": true,
+  "tokens": 73,
+  "prompt_tokens": 137
+ },
+ {
+  "index": 817,
+  "kept": true,
+  "right": true,
+  "answer_end": "Paul should buy 15 more cupcakes.\n\n15",
+  "gold": "15",
+  "thought": true,
+  "tokens": 73,
+  "prompt_tokens": 126
+ },
+ {
+  "index": 817,
+  "kept": false,
+  "right": true,
+  "answer_end": "Paul should buy 15 more cupcakes.\n\n15",
+  "gold": "15",
+  "thought": true,
+  "tokens": 108,
+  "prompt_tokens": 122
+ },
+ {
+  "index": 844,
+  "kept": true,
+  "right": true,
+  "answer_end": " dishes: \\(30 + 60 = 90\\)  \nCombined: \\(90 + 90 = 180\\)\n\n180",
+  "gold": "180",
+  "thought": true,
+  "tokens": 1761,
+  "prompt_tokens": 138
+ },
+ {
+  "index": 844,
+  "kept": false,
+  "right": true,
+  "answer_end": "  \nTotal dishes: 60 + 30 = 90  \nTogether: 90 + 90 = 180\n\n180",
+  "gold": "180",
+  "thought": true,
+  "tokens": 1103,
+  "prompt_tokens": 134
+ },
+ {
+  "index": 870,
+  "kept": true,
+  "right": true,
+  "answer_end": "er month. Over 4 weeks, that is $160 ÷ 4 = $40 per week.\n\n40",
+  "gold": "40",
+  "thought": true,
+  "tokens": 158,
+  "prompt_tokens": 143
+ },
+ {
+  "index": 870,
+  "kept": false,
+  "right": true,
+  "answer_end": "40",
+  "gold": "40",
+  "thought": true,
+  "tokens": 194,
+  "prompt_tokens": 139
+ },
+ {
+  "index": 896,
+  "kept": true,
+  "right": true,
+  "answer_end": "250",
+  "gold": "250",
+  "thought": true,
+  "tokens": 163,
+  "prompt_tokens": 138
+ },
+ {
+  "index": 896,
+  "kept": false,
+  "right": true,
+  "answer_end": "0\\) dollars car payment is \\(750 - 500 = 250\\) dollars.\n\n250",
+  "gold": "250",
+  "thought": true,
+  "tokens": 208,
+  "prompt_tokens": 134
+ },
+ {
+  "index": 923,
+  "kept": true,
+  "right": true,
+  "answer_end": "2",
+  "gold": "2",
+  "thought": true,
+  "tokens": 370,
+  "prompt_tokens": 161
+ },
+ {
+  "index": 923,
+  "kept": false,
+  "right": true,
+  "answer_end": "2",
+  "gold": "2",
+  "thought": true,
+  "tokens": 1207,
+  "prompt_tokens": 157
+ },
+ {
+  "index": 949,
+  "kept": true,
+  "right": true,
+  "answer_end": "42",
+  "gold": "42",
+  "thought": true,
+  "tokens": 83,
+  "prompt_tokens": 116
+ },
+ {
+  "index": 949,
+  "kept": false,
+  "right": true,
+  "answer_end": "42",
+  "gold": "42",
+  "thought": true,
+  "tokens": 198,
+  "prompt_tokens": 112
+ },
+ {
+  "index": 976,
+  "kept": true,
+  "right": true,
+  "answer_end": "540",
+  "gold": "540",
+  "thought": true,
+  "tokens": 448,
+  "prompt_tokens": 172
+ },
+ {
+  "index": 976,
+  "kept": false,
+  "right": true,
+  "answer_end": "540",
+  "gold": "540",
+  "thought": true,
+  "tokens": 523,
+  "prompt_tokens": 168
+ },
+ {
+  "index": 1002,
+  "kept": true,
+  "right": true,
+  "answer_end": " Peter sold \\(3.5 + 4.5 = 8\\) boxes.  \n\\(64 \\div 8 = 8\\).\n\n8",
+  "gold": "8",
+  "thought": true,
+  "tokens": 283,
+  "prompt_tokens": 138
+ },
+ {
+  "index": 1002,
+  "kept": false,
+  "right": true,
+  "answer_end": "8",
+  "gold": "8",
+  "thought": true,
+  "tokens": 135,
+  "prompt_tokens": 134
+ },
+ {
+  "index": 1028,
+  "kept": true,
+  "right": true,
+  "answer_end": "200",
+  "gold": "200",
+  "thought": true,
+  "tokens": 529,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 1028,
+  "kept": false,
+  "right": true,
+  "answer_end": "10% of the remaining $2000 is $200 per month.\n\n200",
+  "gold": "200",
+  "thought": true,
+  "tokens": 541,
+  "prompt_tokens": 149
+ },
+ {
+  "index": 1055,
+  "kept": true,
+  "right": true,
+  "answer_end": "$2304",
+  "gold": "2304",
+  "thought": true,
+  "tokens": 143,
+  "prompt_tokens": 132
+ },
+ {
+  "index": 1055,
+  "kept": false,
+  "right": true,
+  "answer_end": "1.6 = $192 per month  \nYearly cost: $192 × 12 = 2304  \n\n2304",
+  "gold": "2304",
+  "thought": true,
+  "tokens": 154,
+  "prompt_tokens": 128
+ },
+ {
+  "index": 1081,
+  "kept": true,
+  "right": true,
+  "answer_end": "195",
+  "gold": "195",
+  "thought": true,
+  "tokens": 133,
+  "prompt_tokens": 138
+ },
+ {
+  "index": 1081,
+  "kept": false,
+  "right": true,
+  "answer_end": "nkie's score was \\(2 \\times 90 + 15 = 180 + 15 = 195\\).\n\n195",
+  "gold": "195",
+  "thought": true,
+  "tokens": 160,
+  "prompt_tokens": 134
+ },
+ {
+  "index": 1107,
+  "kept": true,
+  "right": true,
+  "answer_end": "0 ÷ 0.40 = 600.\n\nGirls = 600 − 240 = 360.\n\nFinal answer: 360",
+  "gold": "360",
+  "thought": true,
+  "tokens": 234,
+  "prompt_tokens": 115
+ },
+ {
+  "index": 1107,
+  "kept": false,
+  "right": true,
+  "answer_end": "is \\(240 / 0.40 = 600\\). Girls are \\(600 - 240 = 360\\).\n\n360",
+  "gold": "360",
+  "thought": true,
+  "tokens": 277,
+  "prompt_tokens": 111
+ },
+ {
+  "index": 1134,
+  "kept": true,
+  "right": true,
+  "answer_end": "$28 more, which at $4 per week is 7 weeks.  \nFinal answer: 7",
+  "gold": "7",
+  "thought": true,
+  "tokens": 152,
+  "prompt_tokens": 136
+ },
+ {
+  "index": 1134,
+  "kept": false,
+  "right": true,
+  "answer_end": "7",
+  "gold": "7",
+  "thought": true,
+  "tokens": 113,
+  "prompt_tokens": 132
+ },
+ {
+  "index": 1160,
+  "kept": true,
+  "right": true,
+  "answer_end": "1125",
+  "gold": "1125",
+  "thought": true,
+  "tokens": 180,
+  "prompt_tokens": 143
+ },
+ {
+  "index": 1160,
+  "kept": false,
+  "right": true,
+  "answer_end": "Wednesday reports = 5168 − 1907 − 2136 = 1125\n\n1125",
+  "gold": "1125",
+  "thought": true,
+  "tokens": 703,
+  "prompt_tokens": 139
+ },
+ {
+  "index": 1187,
+  "kept": true,
+  "right": false,
+  "answer_end": "ervals of 15 minutes.  \n\\(20 \\times 15 = 300\\) minutes.\n\n300",
+  "gold": "5",
+  "thought": true,
+  "tokens": 842,
+  "prompt_tokens": 140
+ },
+ {
+  "index": 1187,
+  "kept": false,
+  "right": true,
+  "answer_end": "5",
+  "gold": "5",
+  "thought": true,
+  "tokens": 1286,
+  "prompt_tokens": 136
+ },
+ {
+  "index": 1213,
+  "kept": true,
+  "right": true,
+  "answer_end": "Final answer: 31",
+  "gold": "31",
+  "thought": true,
+  "tokens": 4617,
+  "prompt_tokens": 157
+ },
+ {
+  "index": 1213,
+  "kept": false,
+  "right": true,
+  "answer_end": "31",
+  "gold": "31",
+  "thought": true,
+  "tokens": 569,
+  "prompt_tokens": 153
+ },
+ {
+  "index": 1239,
+  "kept": true,
+  "right": true,
+  "answer_end": "50",
+  "gold": "50",
+  "thought": true,
+  "tokens": 291,
+  "prompt_tokens": 145
+ },
+ {
+  "index": 1239,
+  "kept": false,
+  "right": true,
+  "answer_end": "8 hours/day = 40 hours available.  \n20 ÷ 40 = 0.5 = 50%.\n\n50",
+  "gold": "50",
+  "thought": true,
+  "tokens": 466,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 1266,
+  "kept": true,
+  "right": true,
+  "answer_end": "147",
+  "gold": "147",
+  "thought": true,
+  "tokens": 131,
+  "prompt_tokens": 141
+ },
+ {
+  "index": 1266,
+  "kept": false,
+  "right": true,
+  "answer_end": " kilograms per day. Over 7 days: \\(21 \\times 7 = 147\\).\n\n147",
+  "gold": "147",
+  "thought": true,
+  "tokens": 197,
+  "prompt_tokens": 137
+ },
+ {
+  "index": 1292,
+  "kept": true,
+  "right": true,
+  "answer_end": "67",
+  "gold": "67",
+  "thought": true,
+  "tokens": 186,
+  "prompt_tokens": 135
+ },
+ {
+  "index": 1292,
+  "kept": false,
+  "right": true,
+  "answer_end": "67",
+  "gold": "67",
+  "thought": true,
+  "tokens": 264,
+  "prompt_tokens": 131
+ }
+]
